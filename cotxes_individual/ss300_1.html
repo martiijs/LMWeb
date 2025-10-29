@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS +300 - NPM</title>
+    <link rel="stylesheet" href="individual.css">
+    <link rel="stylesheet" href="principalheadercotxes.css">
+</head>
+<body>
+  <div id="header-container"></div>
+  <script>
+    fetch('headercotxes.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('header-container').innerHTML = data;
+      });
+  </script>
+  <h2>Bugatti Chiron Super Sport +300</h2>
+  <div class="wrapper">
+    <div class="content">
+      <div class="carousel">
+        <img src="./fotos_cotxes/ss300_1.jpg.jpg" alt="Cotxe 1" class="carousel-img active">
+        <img src="./fotos_cotxes/ss300_2.jpg" alt="Cotxe 2" class="carousel-img">
+        <img src="./fotos_cotxes/ss300_3.jpg" alt="Cotxe 3" class="carousel-img">
+        <img src="./fotos_cotxes/ss300_4.jpg" alt="Cotxe 3" class="carousel-img">
+        <img src="./fotos_cotxes/ss300_5.jpg" alt="Cotxe 3" class="carousel-img">
+        
+        <button class="prev">&#10094; Anterior</button>
+        <button class="next">Següent &#10095;</button>
+      </div>
+      <script src="carousel.js"></script>
+      <div class="info-panel">
+        <h3>Informació del Cotxe</h3>
+        <h3><span id="preu"></span></h3>
+        <p><strong>Marca:</strong> <span id="marca"></span></p>
+        <p><strong>Model:</strong> <span id="model"></span></p>
+        <p><strong>Kilometres:</strong> <span id="kilometres"></span></p>
+        <p><strong>Color:</strong> <span id="color"></span></p>
+        <p><strong>Tipus:</strong> <span id="tipus"></span></p>
+        <p><strong>Any:</strong> <span id="any"></span></p>
+        <p><strong>Unitats produides:</strong> <span id="unitats"></span></p>
+      </div>
+    </div>
+  </div>
+  <div class="descripciocotxe">
+    <p>Bugatti Chiron Super Sport +300 Edició limitada a 30 unitats amb només 650Km.</p>
+    <p>Carrosería quasi entera de fibra de carboni amb ratlles taronjes.</p>
+    <p>Aquest cotxe ha tingut 0 accidents i ha passat totes les revisions en tallers oficials.</p>
+  </div>
+  <div class="mesinfo">
+    <div class="moreinfo-panel">
+      <h3><strong>Més informació:</strong></h3>
+      <p><strong>Carrosería de fibra de carboni en color original</strong></p>
+      <p><strong>Aleró posterior retractil</strong></p>
+      <p><strong>1600 Cavalls</strong></p>
+      <p><strong>Motor W16</strong></p>
+      <p><strong>Velocitat màxima de 490Km/h</strong></p>
+      <p><strong>650 Kilometres</strong></p>
+      <p><strong>Hypercar</strong></p>
+      <p><strong>2 places</strong></p>
+      <p><strong>Transmisió automàtica</strong></p>
+    </div>
+  </div>
+  <script src="info.js"></script>
+</body>
+</html>

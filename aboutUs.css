@@ -1,0 +1,101 @@
+/* General reset i estils bàsics */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.text-about-us {
+    color: white;
+}
+
+.title{
+    color: #cf0000;
+    font-size: 50px;
+}
+
+.about-us-body {
+    background-color: #000000;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Contenidor principal */
+#about-us {
+    padding: 40px 20px;
+    background-color: #000000;
+    border-top: 5px solid #cf0000;
+}
+
+/* Contenidor interior */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Ícones socials */
+.social-iconsAU {
+    filter: invert(1);
+    display: flex;
+    justify-content: center;
+    margin-right: -150px;
+}
+
+.social-iconsAU a img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-iconsAU a img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+#FacebookAU {
+    width: 37px;
+    height: 37px;
+    margin-bottom: 3px;
+}
+
+#LinkedinAU {
+    width: 50px;
+    height: 50px;
+    margin-bottom: -2px;
+}
+
+.container.aboutUs-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.social-iconsAU {
+    margin-top: 12px;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    order: 2; /* assegura que va després */
+}
+
+.aboutUs-text {
+    flex: 2;
+    text-align: justify;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    order: 1; /* assegura que va primer */
+}
+
+

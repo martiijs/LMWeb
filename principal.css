@@ -1,0 +1,152 @@
+
+body {
+    background-color: rgb(216, 218, 218);
+}
+
+#top-bar{
+    background-color: #f7f7f7;
+}
+
+.top-bar-content {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: #f7f7f7;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.social-icons img {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+    margin-left: 10px;
+    transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+.social-icons > a {
+    text-decoration: none;
+}
+
+#Facebook {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 3px;
+}
+
+#Linkedin {
+    width: 40px;
+    height: 40px;
+    margin-bottom: -2px;
+}
+
+.contact-info{
+    font-size: 20px;
+    color: rgb(88, 88, 88);
+    margin-left: 15px;
+    margin-right:10px;
+}
+.header-listing-fixed{
+    border:3px solid black;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.contact-info span {
+    transition: font-weight 0.1s;
+    transition: font-size 0.5s;
+    margin-right:15px;
+}
+
+.contact-info span:hover{
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.logo-icon {
+    margin-top: 15px;
+    width: 300px;
+    height: 300px;
+}
+
+.container-header {
+    display: flex;
+    align-items: center; /* centra verticalment el logo i la llista */
+    justify-content: space-between;            /* espai entre logo i menú */
+    padding: 20px;
+    background-color: black;
+}
+
+.listing-logo {
+    border: 5px outset red;
+    background-color: rgb(66, 66, 66);
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.listing-menu {
+    list-style: none;         /* Treu els punts de la llista */
+    padding: 0;               /* Elimina l'espai intern */
+    margin: 0;                /* Elimina el marge */
+    display: flex;            /* Fa que els <li> estiguin en línia */
+    gap: 20px;                /* Espai entre els elements, opcional */
+}
+
+.menu-item {
+    height: 30px;
+    text-align: center;
+    display: flex;                      /* FLEX per controlar l'alineació */
+    align-items: center;               /* Centra verticalment el contingut */
+    justify-content: center;           /* Centra horitzontalment */
+    background-color: rgb(104, 104, 104);
+    padding: 10px;
+    margin-bottom: 10px;
+    transition: width 0.5s, height 0.5s, background-color;
+}
+
+.menu-item > a {
+    text-decoration: none;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: white;
+    width: 100%;      
+}
+
+.menu-item:hover {
+    background-color: rgb(31, 31, 31);
+    width: 150px;
+    height: 40px;
+}
+
+.description {
+    font-size: 36px;
+    color: black;
+    font-weight: normal;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-top: -150px;
+    margin-bottom: 30px;
+}
+
+.resaltat {
+    font-weight: bold;
+    color: rgb(204, 0, 0);
+}
+
+.presentation {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+}

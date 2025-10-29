@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory-NPM</title>
+    <link rel="stylesheet" href="inventory.css">
+    <link rel="stylesheet" href="/cotxes_individual/principalheadercotxes.css">
+</head>
+<body>
+    <div id="header-container"></div>
+
+    <h2>Vehicles a la venta</h2>
+    <div id="main-layout">
+        <!-- Aquí el buscador será insertado por filtres.js -->
+        <div id="vehicles-container"></div>
+    </div>
+
+    <script src="carregarvehicles.js"></script>
+
+    <script src="filtres.js"></script>
+
+    <script>
+        fetch('./cotxes_individual/headercotxes.html')
+          .then(res => res.text())
+          .then(data => {
+            document.getElementById('header-container').innerHTML = data;
+          });
+      </script>
+</body>
+</html>
